@@ -1,7 +1,7 @@
 # Nyi Ye Naing
 
 Full-stack developer: Laravel and React apps on PostgreSQL/MySQL, plus AI features in
-Python/FastAPI. Based in Pathum Thani, Thailand. Open to full-time, part-time or remote
+Python/FastAPI. Based in Bangkok, Thailand. Open to full-time, part-time or remote
 roles (as of December 2026).
 
 ## What I've built
