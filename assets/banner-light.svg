@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t">
+  <title id="t">Nyi Ye Naing — Full-Stack Developer</title>
+  <rect width="1200" height="300" fill="#FFFFFF"/>
+  <rect x="64" y="64" width="28" height="28" fill="#D82C2C"/>
+  <text x="64" y="186" fill="#1A1A1A" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="88" font-weight="700" letter-spacing="-3">Nyi Ye Naing<tspan fill="#D82C2C">.</tspan></text>
+  <rect x="64" y="216" width="1072" height="2" fill="#1A1A1A"/>
+  <text x="64" y="254" fill="#5F6766" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="500">Full-Stack Developer · Laravel · React · Python/FastAPI</text>
+</svg>
